@@ -1,0 +1,23 @@
+{
+  "name": "bun-note-cli",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "scripts": {
+    "start": "bun index.ts",
+    "compile": "bun build ./index.ts --compile --outfile ./build/mycli"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "bin": {
+    "note": "index.ts"
+  },
+  "dependencies": {
+    "@types/yargs": "^17.0.35",
+    "yargs": "^18.0.0"
+  }
+}
