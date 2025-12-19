@@ -4,7 +4,8 @@
   "type": "module",
   "private": true,
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "@types/yargs": "^17.0.35"
   },
   "scripts": {
     "start": "bun index.ts",
@@ -17,7 +18,6 @@
     "note": "index.ts"
   },
   "dependencies": {
-    "@types/yargs": "^17.0.35",
     "yargs": "^18.0.0"
   }
 }
